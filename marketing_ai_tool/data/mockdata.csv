@@ -1,0 +1,11 @@
+Campaign_ID,Campaign_Name,Channel,Start_Date,End_Date,Budget_Allocated_USD,Amount_Spent_USD,Impressions,Clicks,CTR (%),Conversions,Cost_Per_Conversion_USD,Leads_Generated,Landing_Page_URL,Geo_Target,Device_Type,Audience_Segment,Ad_Format,Conversion_Rate (%),Revenue_Generated_USD,ROI (%)
+CMP001,AI Solutions for Enterprise,LinkedIn,01-06-2025 00:00,07-06-2025 00:00,1000,950,25000,950,3.8,120,7.9,100,example.com/ai,US,Desktop,CTOs & CIOs,Text + Image,12.6,7500,689
+CMP002,Data Engineering Services,Google,08-06-2025 00:00,14-06-2025 00:00,1200,1100,30000,1100,3.7,140,7.86,130,example.com/data,US,Mobile,Data Heads,Responsive,12.7,8200,645
+CMP003,Cloud Migration Email Blast,Email,15-06-2025 00:00,21-06-2025 00:00,500,480,5000,300,6,40,12,38,example.com/email-cloud,Global,Desktop,IT Directors,Email HTML,13.3,1800,275
+CMP004,LinkedIn - Test Automation,LinkedIn,22-06-2025 00:00,28-06-2025 00:00,1500,1450,27000,1200,4.4,160,9.1,140,example.com/test-automation,UK,Desktop,QA Managers,Video Ad,13.3,9200,534
+CMP005,Google - Healthcare AI,Google,29-06-2025 00:00,05-07-2025 00:00,2000,1950,35000,1300,3.7,150,13,145,example.com/healthcare,India,Mobile,HealthTech Leads,Display,11.5,8900,456
+CMP006,Email - CTO Outreach,Email,06-07-2025 00:00,12-07-2025 00:00,600,580,6000,320,5.3,45,12.9,40,example.com/email-cto,US,Desktop,CTOs,Email Plain Text,14.1,1700,293
+CMP007,LinkedIn - Product Launch,LinkedIn,13-07-2025 00:00,19-07-2025 00:00,1800,1700,29000,1250,4.3,155,11,150,example.com/product-launch,US,Mobile,Product Managers,Carousel,12.4,9400,453
+CMP008,Google Ads - DevOps,Google,20-07-2025 00:00,26-07-2025 00:00,2200,2100,37000,1400,3.8,165,12.7,158,example.com/devops,UK,Mobile,DevOps Leads,Search,11.8,9600,357
+CMP009,Email - Case Study Campaign,Email,27-07-2025 00:00,02-08-2025 00:00,550,530,5500,310,5.6,42,12.6,39,example.com/email-case,Global,Desktop,Marketing Heads,Email PDF,13.5,1750,230
+CMP010,LinkedIn - Talent Hiring,LinkedIn,03-08-2025 00:00,09-08-2025 00:00,1300,1250,26000,1100,4.2,138,9.1,134,example.com/hiring,India,Mobile,Tech Recruiters,Text + Image,12.5,8300,564

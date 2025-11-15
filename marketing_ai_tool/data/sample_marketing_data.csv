@@ -1,0 +1,11 @@
+date,channel,campaign,impressions,clicks,conversions,spend,revenue
+2023-01-01,Email,New Year,15000,750,45,500,2250
+2023-01-01,Social Media,New Year,25000,1000,60,800,3600
+2023-01-02,Google Ads,Winter Sale,30000,1200,72,1200,4320
+2023-01-02,Facebook Ads,Winter Sale,20000,800,48,600,2880
+2023-01-03,Display,Brand Awareness,40000,800,24,1000,1440
+2023-01-03,Email,Winter Sale,18000,900,54,600,3240
+2023-01-04,Social Media,Brand Awareness,22000,880,44,700,2640
+2023-01-04,Google Ads,New Year,28000,1120,67,1100,4020
+2023-01-05,Facebook Ads,Brand Awareness,24000,960,58,750,3480
+2023-01-05,Display,Winter Sale,35000,700,21,900,1260
